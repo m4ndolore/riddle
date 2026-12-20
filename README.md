@@ -1,10 +1,12 @@
 # riddle — the diary of Tom Riddle, for the reMarkable Paper Pro
 
-> **This fork** maintains reMarkable 2 takeover support. Upstream is
-> [MaximeRivest/riddle](https://github.com/MaximeRivest/riddle) (PR
-> [#4](https://github.com/MaximeRivest/riddle/pull/4) is the older windowed
-> path; this branch ships takeover). Product work beyond the Tom diary lives
-> in [g-pad](https://github.com/m4ndolore/g-pad).
+> **This fork is no longer maintained and is archived as of 2026-12-20.**
+> It was the reMarkable 2 takeover port of
+> [MaximeRivest/riddle](https://github.com/MaximeRivest/riddle), tested on OS
+> 3.27. Development continues in [g-pad](https://github.com/m4ndolore/g-pad),
+> which runs takeover on the rM2 on OS 3.27, 3.28 and 3.29. The rM2 lessons
+> from this fork are summarised in upstream
+> [issue #13](https://github.com/MaximeRivest/riddle/issues/13#issuecomment-7890321621).
 
 Write on the page with your pen. Rule a line beneath your words and the diary **drinks your ink** —
 your words fade into the paper — the page thinks for a moment, and an answer
